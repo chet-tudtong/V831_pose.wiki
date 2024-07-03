@@ -27,6 +27,7 @@
     
 **ปัญหา**  
 1. ระบบแจ้งว่าไม่พบ onnx
+<img width="575" alt="Screenshot 2567-07-03 at 15 50 20" src="https://github.com/chet-tudtong/V831_pose/assets/166409813/7804f0b9-1c0b-429a-b4c5-610882836f54">
 
 
 
