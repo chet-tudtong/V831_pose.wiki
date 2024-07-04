@@ -29,8 +29,12 @@
 1. ระบบแจ้งว่าไม่พบ onnx
 <img width="575" alt="Screenshot 2567-07-03 at 15 50 20" src="https://github.com/chet-tudtong/V831_pose/assets/166409813/7804f0b9-1c0b-429a-b4c5-610882836f54">
 
+**แนวทางแก้ปัญหา**
+1. หาทางแก้ปัญหาเรื่องไม่พบ onnx model (ลองแล้วยังไม่ได้)
+2. หาทางเปลี่ยน onnx model ให้เป็น ncnn model แล้วทำการ quantize ด้วยเครื่องมือเดียวกัน
 
-
+### 20240704:  
+หาทางเปลี่ยน onnx model ให้เป็น ncnn model แล้วทำการ quantize ด้วยเครื่องมือเดียวกัน
 
 
 
