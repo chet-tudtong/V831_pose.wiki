@@ -35,6 +35,13 @@
 
 ### 20240704:  
 หาทางเปลี่ยน onnx model ให้เป็น ncnn model แล้วทำการ quantize ด้วยเครื่องมือเดียวกัน
+https://maixhub.com/  
+工具箱->模型转换->v831
+
+ปัญหา
+1. ระบบแจ้งว่า ไม่พบ ncnn model
+
+![Screenshot 2567-07-04 at 16 14 10](https://github.com/chet-tudtong/V831_pose/assets/166409813/43fcf84d-19f0-401c-a24f-e1f84ffcf6f6)
 
 
 
