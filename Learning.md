@@ -43,5 +43,6 @@ https://maixhub.com/
 
 ![Screenshot 2567-07-04 at 16 14 10](https://github.com/chet-tudtong/V831_pose/assets/166409813/43fcf84d-19f0-401c-a24f-e1f84ffcf6f6)
 
-
+### 20240705:  
+ลองหาวิธีอื่นที่จะทำการ deploy a model ลงใน v831
 
