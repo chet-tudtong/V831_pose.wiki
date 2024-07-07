@@ -22,9 +22,17 @@
 ลองทำการ quantize ตามขั้นตอนที่ 5  
 ศึกษาการ preprocessing ของโมเดล
 
+ข้อสงสัย:  
+ในขั้นตอนที่ 5 ได้อธิบายว่าให้ใช้ mean = 123.675, norm = 0.017125  
+แต่ในขั้นตอนที่ 6 ให้ใช้ mean = 127.5, norm = 0.00784313725490196
+
 ### 20240703:  
 ลองทำการ quantize ตามขั้นตอนที่ 5 (ต่อ)
-    
+ต้องเตรียม zip file ให้มี model, images ดังนี้
+![Screenshot 2567-07-07 at 14 18 13](https://github.com/chet-tudtong/V831_pose/assets/166409813/8cc93077-5527-480d-be6c-ee9db99101f7)
+
+เนื่องจาก resnet ถูก train ด้วย imageNet dataset แต่ต้องขอ permission ในการ download ดังนั้นจึงใช้ ข้อมูลของ coco dataset แทน
+
 **ปัญหา**  
 1. ระบบแจ้งว่าไม่พบ onnx
 <img width="575" alt="Screenshot 2567-07-03 at 15 50 20" src="https://github.com/chet-tudtong/V831_pose/assets/166409813/7804f0b9-1c0b-429a-b4c5-610882836f54">
@@ -45,6 +53,6 @@ https://maixhub.com/
 
 ### 20240705:  
 ลองหาวิธีอื่นที่จะทำการ deploy a model ลงใน v831
-1. จากขั้นตอนที่ 4 เมื่อแปลงจาก onnx ไปเป็น ncnn แล้วจะได้ file.bin และ file.param แต่ยังไม่สามารถ quantize ด้วย awnn ได้ ดังนั้นจะลองทำขั้นตอนที่ 6 โดยให้ file.bin และ file.param จากขั้นตอนที่ 4 แทน
+1. จากขั้นตอนที่ 4 เมื่อแปลงจาก onnx ไปเป็น ncnn แล้วจะได้ ***.bin และ ***.param แต่ยังไม่สามารถ quantize ด้วย awnn ได้  ดังนั้นจะลองทำขั้นตอนที่ 6 โดยให้ ***.bin และ ***.param จากขั้นตอนที่ 4 แทน (ไม่สำเร็จ ระบบแจ้งว่า support เฉพาะ awnn model เท่านั้น
 
 
