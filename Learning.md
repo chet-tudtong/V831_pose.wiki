@@ -57,3 +57,21 @@ https://maixhub.com/
 1. จากขั้นตอนที่ 4 เมื่อแปลงจาก onnx ไปเป็น ncnn แล้วจะได้ ***.bin และ ***.param แต่ยังไม่สามารถ quantize ด้วย awnn ได้  ดังนั้นจะลองทำขั้นตอนที่ 6 โดยให้ ***.bin และ ***.param จากขั้นตอนที่ 4 แทน (ไม่สำเร็จ ระบบแจ้งว่า support เฉพาะ awnn model เท่านั้น
 
 
+## Week 2  
+### 20240708
+เรียนรู้การใช้ v831 เพิ่มเติม  
+1. จาก https://wiki.sipeed.com/soft/maixpy3/zh/index.html  
+MaixPy3 - เป็น IDE ที่ออกแบบมาให้ใช้กับ Maix-II(v831): July 11, 2022MaixPy3 does not support Windows, MacOS, Android and other operating systems.   
+เข้าใจว่าเป็นการ run MaixPy3 บน linux เช่น Raspberry pi แต่เราไม่จำเป็นต้องทำอย่างนั้น เราน่าจะ run บน v831  
+ตัว v831 ที่ใช้มี MaixPy3 ลงมาให้อยู่แล้ว
+สามารถใช้ jupyter บน computer เพื่อเชื่อมไปยัง v831 ได้ โดยใช้ rpyc_ikernel (แต่ยังทำไม่ได้)  
+
+server side error:  
+
+![Screenshot 2567-07-08 at 23 27 44](https://github.com/chet-tudtong/V831_pose/assets/166409813/827e1c7e-61de-4523-90b0-a53d0a5f378d)
+
+
+client side error:  
+
+![Screenshot 2567-07-08 at 23 27 19](https://github.com/chet-tudtong/V831_pose/assets/166409813/622dad7e-3f91-4486-8006-1ba90c1cf13c)
+
