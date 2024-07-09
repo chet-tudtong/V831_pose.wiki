@@ -75,3 +75,8 @@ client side error:
 
 ![Screenshot 2567-07-08 at 23 27 19](https://github.com/chet-tudtong/V831_pose/assets/166409813/622dad7e-3f91-4486-8006-1ba90c1cf13c)
 
+### 20240709  
+client side error บางส่วนแก้ได้ด้วยการติดตั้ง adb ในฝั่ง client (raspberrypi: sudo apt install adb)  
+ข้ามเรื่อง MaixPy3-IDE ไปก่อน  
+การใช้ adb shell บน raspberrypi ต้อง eject drive ของ v831 ก่อน  
+ทำความเข้าใจ v831 ในส่วนอื่นก่อน (https://wiki.sipeed.com/news/MaixPy3/v831_usage/v831_usage.html)  
