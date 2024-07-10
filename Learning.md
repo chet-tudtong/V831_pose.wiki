@@ -80,3 +80,9 @@ client side error บางส่วนแก้ได้ด้วยการ�
 ข้ามเรื่อง MaixPy3-IDE ไปก่อน  
 การใช้ adb shell บน raspberrypi ต้อง eject drive ของ v831 ก่อน  
 ทำความเข้าใจ v831 ในส่วนอื่นก่อน (https://wiki.sipeed.com/news/MaixPy3/v831_usage/v831_usage.html)  
+
+### 20240710
+หาทางแก้ปัญหาเรื่องการใช้ online tool ในการ quantization  
+โดยที่ปัญหาตอนนี้คือ ใส่ onnx model หรือ ncnn model และทำ xxx.zip ตามที่ tool ต้องการแล้ว แต่ทำไม tool ถึงแจ้งว่าหา onnx model หรือ ncnn model ไม่เจอ
+
+![Screenshot 2567-07-10 at 10 11 06](https://github.com/chet-tudtong/V831_pose/assets/166409813/e2b94e0c-0cef-4ffa-b5c4-a1c2b2714fd9)
