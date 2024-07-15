@@ -93,7 +93,8 @@ client side error บางส่วนแก้ได้ด้วยการ�
 ### 20240712
 ลาไปทำธุระด่วน  
 
+## Week3
 ### 20240715
 สามารถใช้ online tool ในการ quantization ได้แล้ว
 ที่ผ่านมาปัญหาเกิดจาก ผมใช้ macOS ในการ zip file แล้วส่งให้กับ online tool ซึ่งใน zip file ของ macOS นั้น จะมี file/folder บางอย่างเพิ่มเข้ามาด้วย อาจทำให้ online tool ทำงานผิดพลาดได้ ดังนั้น ผมจึงลองทำการ zip file บน windows แล้วส่งให้กับ online tool ปรากฎว่า online tool ทำงานได้
-
+แต่ยังไม่สามารถทำ step ที่ 6 ในตัวอย่างได้ทั้งหมด
