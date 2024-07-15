@@ -86,3 +86,14 @@ client side error บางส่วนแก้ได้ด้วยการ�
 โดยที่ปัญหาตอนนี้คือ ใส่ onnx model หรือ ncnn model และทำ xxx.zip ตามที่ tool ต้องการแล้ว แต่ทำไม tool ถึงแจ้งว่าหา onnx model หรือ ncnn model ไม่เจอ
 
 ![Screenshot 2567-07-10 at 10 11 06](https://github.com/chet-tudtong/V831_pose/assets/166409813/e2b94e0c-0cef-4ffa-b5c4-a1c2b2714fd9)
+
+### 20240711
+ลาไปทำธุระด่วน  
+
+### 20240712
+ลาไปทำธุระด่วน  
+
+### 20240715
+สามารถใช้ online tool ในการ quantization ได้แล้ว
+ที่ผ่านมาปัญหาเกิดจาก ผมใช้ macOS ในการ zip file แล้วส่งให้กับ online tool ซึ่งใน zip file ของ macOS นั้น จะมี file/folder บางอย่างเพิ่มเข้ามาด้วย อาจทำให้ online tool ทำงานผิดพลาดได้ ดังนั้น ผมจึงลองทำการ zip file บน windows แล้วส่งให้กับ online tool ปรากฎว่า online tool ทำงานได้
+
