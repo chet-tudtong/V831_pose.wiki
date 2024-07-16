@@ -1,5 +1,5 @@
 ## Week 1
-### 20240701:  
+### 20240701  
 เรียนรู้ตัวอย่างการ deploy resnet18 to v831 จากตัวอย่าง https://wiki.sipeed.com/ai/en/deploy/v831.html#  
   
 หลักการ:
@@ -19,7 +19,7 @@
 **การแก้ปัญหา:**
 1. พยายามหาวิธีการ build เพื่อให้ได้ onnx2ncnn แต่ยังไม่สำเร็จ เนื่องจากยังไม่เข้าใจวิธีการ build แต่ต่อมาก็พบว่าในขั้นตอนที่ 4 นี้นั้น อาจไม่จำเป็น เพราะในขั้นตอนที่ 5 เอกสารบอกว่า ตัวโปรแกรมที่ใช้ quantize นั้น สามารถใช้กับตัว onnx ได้เลย ไม่จำเป็นต้องแปลงให้เป็น ncnn ก่อน
 
-### 20240702:  
+### 20240702  
 ลองทำการ quantize ตามขั้นตอนที่ 5  
 ศึกษาการ preprocessing ของโมเดล
 
@@ -27,7 +27,7 @@
 ในขั้นตอนที่ 5 ได้อธิบายว่าให้ใช้ mean = 123.675, norm = 0.017125  
 แต่ในขั้นตอนที่ 6 ให้ใช้ mean = 127.5, norm = 0.00784313725490196
 
-### 20240703:  
+### 20240703  
 ลองทำการ quantize ตามขั้นตอนที่ 5 (ต่อ)
 ต้องเตรียม zip file ให้มี model, images ดังนี้
 ![Screenshot 2567-07-07 at 14 18 13](https://github.com/chet-tudtong/V831_pose/assets/166409813/8cc93077-5527-480d-be6c-ee9db99101f7)
@@ -42,7 +42,7 @@
 1. หาทางแก้ปัญหาเรื่องไม่พบ onnx model (ลองแล้วยังไม่ได้)
 2. หาทางเปลี่ยน onnx model ให้เป็น ncnn model แล้วทำการ quantize ด้วยเครื่องมือเดียวกัน
 
-### 20240704:  
+### 20240704  
 หาทางเปลี่ยน onnx model ให้เป็น ncnn model แล้วทำการ quantize ด้วยเครื่องมือเดียวกัน
 https://maixhub.com/  
 工具箱->模型转换->v831
@@ -52,7 +52,7 @@ https://maixhub.com/
 
 ![Screenshot 2567-07-04 at 16 14 10](https://github.com/chet-tudtong/V831_pose/assets/166409813/43fcf84d-19f0-401c-a24f-e1f84ffcf6f6)
 
-### 20240705:  
+### 20240705  
 ลองหาวิธีอื่นที่จะทำการ deploy a model ลงใน v831
 1. จากขั้นตอนที่ 4 เมื่อแปลงจาก onnx ไปเป็น ncnn แล้วจะได้ ***.bin และ ***.param แต่ยังไม่สามารถ quantize ด้วย awnn ได้  ดังนั้นจะลองทำขั้นตอนที่ 6 โดยให้ ***.bin และ ***.param จากขั้นตอนที่ 4 แทน (ไม่สำเร็จ ระบบแจ้งว่า support เฉพาะ awnn model เท่านั้น
 
@@ -100,4 +100,10 @@ client side error บางส่วนแก้ได้ด้วยการ�
 หรือ zip ด้วย macOS แต่ลบ file ที่เกินมาใน zip ด้วยคำสั่ง  
     zip filename.zip -d "__MACOSX*"  
 ก็จะสามารถใช้ได้เช่นกัน  
+
+### 20240716
+pose estimation model สำหรับ v831 ไม่มีตัวอย่าง  
+ทดลอง pose estimation model สำหรับ platform อื่น (MaixCAM)  https://maixhub.com/model/zoo/401  
+ผลคือ ในตัวอย่างของ MaixCAM ใช้ MaixPy library ซึ่งมี YOLOv8 ที่ใช้ในทำ pose estimation มาให้ แต่ใน v831 ซึ่งใช้ MaixPy3 library ไม่มี YOLOv8 มาให้จึงใช้ code ตัวอย่างของ MaixCAM กับ v831 ไม่ได้ ต้องลองหา model ตัวอื่น  
+
 
