@@ -106,4 +106,6 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 ทดลอง pose estimation model สำหรับ platform อื่น (MaixCAM)  https://maixhub.com/model/zoo/401  
 ผลคือ ในตัวอย่างของ MaixCAM ใช้ MaixPy library ซึ่งมี YOLOv8 ที่ใช้ในทำ pose estimation มาให้ แต่ใน v831 ซึ่งใช้ MaixPy3 library ไม่มี YOLOv8 มาให้จึงใช้ code ตัวอย่างของ MaixCAM กับ v831 ไม่ได้ ต้องลองหา model ตัวอื่น  
 
-
+### 20240717  
+ลอง YOLOv5 จาก https://github.com/TexasInstruments/edgeai-yolov5/tree/yolo-pose?tab=readme-ov-file  
+แต่ยังไม่สำเร็จ
