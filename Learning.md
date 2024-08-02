@@ -109,3 +109,34 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 ### 20240717  
 ลอง YOLOv5 จาก https://github.com/TexasInstruments/edgeai-yolov5/tree/yolo-pose?tab=readme-ov-file  
 แต่ยังไม่สำเร็จ
+
+### 20240718
+ลาไปทำธุระ
+
+### 20240719
+ลาไปทำธุระ
+
+### 20240723
+ลาไปทำธุระ
+
+### 20240724
+ลาไปทำธุระ
+
+### 20240725
+ลาไปทำธุระ
+
+### 20240726
+ลาไปทำธุระ
+
+### 20240730
+ลาไปทำธุระ
+
+### 20240731
+ลาไปทำธุระ
+
+### 20240801
+ลาไปทำธุระ
+
+### 20240802
+ลอง YOLOv5 จาก https://github.com/TexasInstruments/edgeai-yolov5/tree/yolo-pose?tab=readme-ov-file  ต่อ
+
