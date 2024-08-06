@@ -142,3 +142,14 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 ### 20240802
 ลอง YOLOv5 จาก https://github.com/TexasInstruments/edgeai-yolov5/tree/yolo-pose?tab=readme-ov-file  ต่อ
 
+## Week6
+### 20240805
+ลอง YOLOv5 จาก https://github.com/TexasInstruments/edgeai-yolov5/tree/yolo-pose?tab=readme-ov-file  ต่อ  
+  
+ปัญหาที่พบ  
+- ไม่สามารถสร้าง environment ด้วย pip install -r requirement.txt ได้ เนื่องจาก Mac m1 ที่ใช้ไม่รองรับกับ library บางตัว (onnxruntime==1.10.0) ต้องลงบน Mac ที่เป็น intel cpu
+- แม้ว่าใช้ pip install -r requirements.txt แต่บาง library ก็ใช้ไม่ได้ เนื่องจากใหม่เกินไป เช่น numpy ต้อง downgrade ลงมา 
+
+### 2024080ุ6
+ลอง YOLOv5 จาก https://github.com/TexasInstruments/edgeai-yolov5/tree/yolo-pose?tab=readme-ov-file  ต่อ  
+
