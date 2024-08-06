@@ -148,8 +148,19 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
   
 ปัญหาที่พบ  
 - ไม่สามารถสร้าง environment ด้วย pip install -r requirement.txt ได้ เนื่องจาก Mac m1 ที่ใช้ไม่รองรับกับ library บางตัว (onnxruntime==1.10.0) ต้องลงบน Mac ที่เป็น intel cpu
-- แม้ว่าใช้ pip install -r requirements.txt แต่บาง library ก็ใช้ไม่ได้ เนื่องจากใหม่เกินไป เช่น numpy ต้อง downgrade ลงมา 
+- แม้ว่าใช้ pip install -r requirements.txt แต่บาง library ก็ใช้ไม่ได้ เนื่องจากใหม่เกินไป เช่น numpy ต้อง downgrade ลงมา pip install "numpy<2"
 
-### 2024080ุ6
+### 20240806
 ลอง YOLOv5 จาก https://github.com/TexasInstruments/edgeai-yolov5/tree/yolo-pose?tab=readme-ov-file  ต่อ  
+จากปัญหาเมื่อวานที่ไม่สามารถใช้ Mac m1 ได้เพราะว่าไม่รองรับ onnxrumtime==1.10.0 เราสามารถแก้ ให้เป็น onnxruntime>=1.10.0 แล้วจะสามารถสร้าง environment บน Mac m1 ได้
+เมื่อสร้าง environment ได้แล้ว สามารถโหลด yolov5s6_pose_640_ti_lite_54p9_82p2.onnx มาใช้ได้ตามตัวอย่าง  
+ต่อไปจะทดลอง convert ด้วย online tool ของ v831 ดูว่าจะทำได้หรือไม่
+
+ปัญหาที่พบ
+- ตอนนี้เข้าใจว่า ตัว online tools ของ v831 นั้นรับ model ที่มี input size ไม่เกิน 500x500 แต่ model ตัวอย่าง YOLOv5 นี้มี input size 640x640 ทำให้ online tools ไม่สามารถใช้ได้ จาก error นี้
+
+![Screenshot 2567-08-06 at 12 22 07](https://github.com/user-attachments/assets/eb4da921-7c54-4b2a-8e7e-66db964cb5ca)
+
+
+ 
 
