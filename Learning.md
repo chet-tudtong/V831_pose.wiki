@@ -165,5 +165,8 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 หาวิธีสร้าง pose model ที่มีขนาด 224x224 
 กำลังทำความเข้าใจ YOLOv5 ดูว่าจะทำ model ที่มี input ขนาด 224x224 ได้อย่างไร  
 
-
+### 20240808
+หาวิธีสร้าง pose model ที่มีขนาด 224x224 ต่อ
+จากที่เข้าใจ เพื่อให้ได้ YOLOv5 model ที่มี input ขนาด 224x224 จะต้อง สร้าง YOLOv5 แล้ว train ใหม่ โดย set ให้มี input size เท่ากับ 224x224
+แต่พบปัญหาว่า ไม่สามารถ run train.py จาก repo ที่ clone มาจาก Texas Instruments ได้ โดยขึ้น error เกี่ยวกัน "Can't get attribute 'SPPF' on <module 'model.common' และไม่รู้จะแก้อย่างไร จึงคิดว่าจะ clone YOLOv5 จาก Ultralytics แล้วหาทางทำให้เป็น pose model ตามตัวอย่างของ Texas Instruments.
 
