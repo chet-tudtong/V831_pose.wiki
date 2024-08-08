@@ -161,6 +161,9 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 
 ![Screenshot 2567-08-06 at 12 22 07](https://github.com/user-attachments/assets/eb4da921-7c54-4b2a-8e7e-66db964cb5ca)
 
+### 20240807
+หาวิธีสร้าง pose model ที่มีขนาด 224x224 
+กำลังทำความเข้าใจ YOLOv5 ดูว่าจะทำ model ที่มี input ขนาด 224x224 ได้อย่างไร  
 
- 
+
 
