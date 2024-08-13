@@ -162,16 +162,20 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 ![Screenshot 2567-08-06 at 12 22 07](https://github.com/user-attachments/assets/eb4da921-7c54-4b2a-8e7e-66db964cb5ca)
 
 ### 20240807
-หาวิธีสร้าง pose model ที่มีขนาด 224x224 
+หาวิธีสร้าง pose model ที่มีขนาด 224x224  
 กำลังทำความเข้าใจ YOLOv5 ดูว่าจะทำ model ที่มี input ขนาด 224x224 ได้อย่างไร  
 
 ### 20240808
-หาวิธีสร้าง pose model ที่มีขนาด 224x224 ต่อ
+หาวิธีสร้าง pose model ที่มีขนาด 224x224 ต่อ  
 จากที่เข้าใจ เพื่อให้ได้ YOLOv5 model ที่มี input ขนาด 224x224 จะต้อง สร้าง YOLOv5 แล้ว train ใหม่ โดย set ให้มี input size เท่ากับ 224x224
 แต่พบปัญหาว่า ไม่สามารถ run train.py จาก repo ที่ clone มาจาก Texas Instruments ได้ โดยขึ้น error เกี่ยวกัน "Can't get attribute 'SPPF' on <module 'model.common' และไม่รู้จะแก้อย่างไร จึงคิดว่าจะ clone YOLOv5 จาก Ultralytics แล้วหาทางทำให้เป็น pose model ตามตัวอย่างของ Texas Instruments.
 
 ### 20240809
-วันนี้ลอง YOLOv8 เพราะมี pose model ให้อยู่แล้ว แล้วลองเปลี่ยน input size ตอน convert เป็น onnx ได้
+วันนี้ลอง YOLOv8 เพราะมี pose model ให้อยู่แล้ว แล้วลองเปลี่ยน input size ตอน convert เป็น onnx ได้  
 ปัญหาที่พบ
 - version ของ onnx ที่ใช้ convert model นั้น ใหม่กว่าของ v831 online tools ทำให้ไม่สามารถใช้ online tools ได้ วิธีแก้คือ ต้องกำหนด parameter optset เท่ากับ 17 จะให้ได้
 - YOLOv8 ใช้ activation เป็น SiLU ซึ่ง v831 online tools ไม่รองรับ คิดว่าจะต้องเปลี่ยน SiLU ให้เป็นอย่างอื่น แล้วค่อยใช้ online tools
+
+## Week7
+### 20240813
+พยายามทำความเข้าใจว่าจะเปลี่ยน SiLU และ Hardswich เป็นอย่างอื่น เช่น ReLU ได้อย่างไร
