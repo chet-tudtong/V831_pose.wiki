@@ -179,3 +179,7 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 ## Week7
 ### 20240813
 พยายามทำความเข้าใจว่าจะเปลี่ยน SiLU และ Hardswich เป็นอย่างอื่น เช่น ReLU ได้อย่างไร
+
+### 20240814
+พยายามทำความเข้าใจ YOLO architecture เพื่อเปลี่ยน activation function
+
