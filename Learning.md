@@ -173,8 +173,13 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 ### 20240809
 วันนี้ลอง YOLOv8 เพราะมี pose model ให้อยู่แล้ว แล้วลองเปลี่ยน input size ตอน convert เป็น onnx ได้  
 ปัญหาที่พบ
-- version ของ onnx ที่ใช้ convert model นั้น ใหม่กว่าของ v831 online tools ทำให้ไม่สามารถใช้ online tools ได้ วิธีแก้คือ ต้องกำหนด parameter optset เท่ากับ 17 จะให้ได้
+- version ของ onnx ที่ใช้ convert model นั้น ใหม่กว่าของ v831 online tools ทำให้ไม่สามารถใช้ online tools ได้ วิธีแก้คือ ต้องกำหนด parameter optset เท่ากับ 17 จะใช้ได้
+
+![Screenshot 2567-08-15 at 22 26 04](https://github.com/user-attachments/assets/0056506e-295b-4cf4-980a-ff15769118c1)
+
 - YOLOv8 ใช้ activation เป็น SiLU ซึ่ง v831 online tools ไม่รองรับ คิดว่าจะต้องเปลี่ยน SiLU ให้เป็นอย่างอื่น แล้วค่อยใช้ online tools
+
+![Screenshot 2567-08-15 at 22 21 01](https://github.com/user-attachments/assets/9d3b6088-6ab0-4513-ab57-34726eb378e0)
 
 ## Week7
 ### 20240813
@@ -182,4 +187,16 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 
 ### 20240814
 พยายามทำความเข้าใจ YOLO architecture เพื่อเปลี่ยน activation function
+
+### 20240815
+วันนี้ลองเปลี่ยน activation function ของ YOLOv5 จาก nn.SiLU() เป็น nn.LeakyReLU() ทำให้ error เกี่ยวกับ swish หายไป แต่ก็ยังมี error อยู่ดี แต่ไม่รู้ว่าเป็นอะไร  
+
+![Screenshot 2567-08-15 at 22 23 31](https://github.com/user-attachments/assets/471e12e7-2037-4f6a-afad-8d2f92b47373)
+
+ได้ลองถามไปยัง page ของ MaixHub ได้คำตอบว่า "v831 not support YOLOv5"  
+
+แนวทางแก้ปัญหาต่อจากนี้
+1. ลองหาดูว่า v831 ไม่ support ส่วนไหนของ YOLOv5 จากที่เข้าใจก็น่าจะรองรับทุก operation ของ YOLO แล้ว
+2. หา model อื่นมาลอง convert ดู
+
 
