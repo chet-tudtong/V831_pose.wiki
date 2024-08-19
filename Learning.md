@@ -199,4 +199,15 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 1. ลองหาดูว่า v831 ไม่ support ส่วนไหนของ YOLOv5 จากที่เข้าใจก็น่าจะรองรับทุก operation ของ YOLO แล้ว
 2. หา model อื่นมาลอง convert ดู
 
+### 20240816
+พยายามทำความเข้าใจ YOLO แล้วลอง YOLOv3 ก็ยังไม่ได้  
+ลองปรับ opset เป็น 12 เพราะเห็นใน code ของ YOLO ของ Texas Instruments ก็ไม่ได้  
+
+
+### 20240819
+ลองทำตามตัวอย่างของ v831 ที่ใช้ YOLO จาก https://github.com/dianjixz/v831_yolo/tree/master?tab=readme-ov-file#这是用于训练-v831-检测模型的仓库  
+ก็ติดปัญหาซึ่งยังไม่เข้าใจว่าคืออะไร
+
+![Screenshot 2567-08-19 at 23 08 21](https://github.com/user-attachments/assets/ce2614ed-ab57-4c2c-bdc2-34b76c118be3)
+
 
