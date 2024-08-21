@@ -211,3 +211,14 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 ![Screenshot 2567-08-19 at 23 08 21](https://github.com/user-attachments/assets/ce2614ed-ab57-4c2c-bdc2-34b76c118be3)
 
 
+### 20240820
+ลอง convert MoveNet model จาก https://github.com/fire717/movenet.pytorch/tree/master  
+
+### 20240821
+ลอง convert MoveNet model แล้วสามารถทำได้ แต่เอา model ที่ convert แล้วมาใช้บน KidBright ยังไม่ได้ ขึ้น error ดังนี้  
+
+![Screenshot 2567-08-21 at 21 44 09](https://github.com/user-attachments/assets/34e93921-919b-4317-9687-4e201921b117)
+
+
+
+
