@@ -243,3 +243,14 @@ pose estimation model สำหรับ v831 ไม่มีตัวอย่�
 ### 20240830
 ศึกษา Docker เพื่อใช้ compile ตัว libmaix เพื่อใช้กับ v831
 
+## Week10
+### 20240902  
+สร้าง container สำหรับ compile ตัว libmaix ได้  
+  
+ปัญหาที่เจอคือ  
+code เป็น X86_64 แต่ container เป็น arm64 ทำให้ไม่สามารถ run code ได้  
+  
+แก้โดย
+ใส่ --platform linux/amd64 ตอนสร้าง container
+
+
