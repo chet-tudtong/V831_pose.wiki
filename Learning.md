@@ -253,4 +253,6 @@ code เป็น X86_64 แต่ container เป็น arm64 ทำให้�
 แก้โดย
 ใส่ --platform linux/amd64 ตอนสร้าง container
 
+### 20240903  
+จากเมื่อสัปดาห์ที่แล้ว เห็นว่ามี code ในส่วนของ pose decoder ใน library (libmaix) และมี source code ตัวอย่างให้ แต่เมื่อ compile มาแล้ว ใช้ไม่ได้ ฟ้อง error ว่า "open center weight file fail" เมื่อไปดูใน source code พบว่ามีการ load "center_weight.bin" ซึ่งไม่รู้ว่าคืออะไร หาบนตัวบอร์ดเองก็ไม่เจอ
 
