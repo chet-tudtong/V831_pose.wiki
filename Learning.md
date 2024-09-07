@@ -256,3 +256,15 @@ code เป็น X86_64 แต่ container เป็น arm64 ทำให้�
 ### 20240903  
 จากเมื่อสัปดาห์ที่แล้ว เห็นว่ามี code ในส่วนของ pose decoder ใน library (libmaix) และมี source code ตัวอย่างให้ แต่เมื่อ compile มาแล้ว ใช้ไม่ได้ ฟ้อง error ว่า "open center weight file fail" เมื่อไปดูใน source code พบว่ามีการ load "center_weight.bin" ซึ่งไม่รู้ว่าคืออะไร หาบนตัวบอร์ดเองก็ไม่เจอ
 
+### 20240904
+### 20240905 
+### 20240906
+สรุปปัญหาตอนนี้
+การพัฒนา software บน V831 แบ่งเป็น 2 ส่วนหลัก ๆ คือ MaixPy3 ซึ่งเป็น Python ซึ่งใช้เป็นตัวที่เรียกใช้ library ที่เป็นภาษาซี (libmaix) อีกที เพื่อประสิทธิภาพในการคำนวน และสามารถใช้ NPU ได้  
+
+จากที่ดู code ใน libmaix นั้น มีการ implement ในส่วนของ pose detection และมีตัวอย่างการใช้งานเป็นภาษาซีให้ แต่พอ compile code ตัวอย่างของ pose detection ซึ่งก็ compile ผ่านและได้ excution file มา แต่พอเอามา run บน v831 ปรากฎว่าตัว excution file ต้องการ "model_int8.bin", "model_int8.param" และ "center_weight.bin" ซึ่งตัว "model_int8.bin" และ "model_int8.param" น่าจะได้จาก convert model คล้าย ๆ กับตัวอย่างอื่น แต่ไม่รู้ว่า "center_weiht.bin" คืออะไร และจะได้มาได้อย่างไร.  
+
+source code ในส่วนของ libmaix นั้นไม่เปิดเผย ทำให้ยากที่จะทำความเข้าใจเวลาที่มีปัญหา และทั้งสอง project (MaixPy3 และ libmaix) ใน GitHub ก็ไม่ได้มีการพัฒนาต่อแล้ว จึงไม่สามารถถามที่ตัว project ได้
+
+แนวทางแก้ปัญหา
+ถามทาง maixhub เกี่ยวกับปัญหาที่เจอ และพยายามทำความเข้าใจ code และ ทำความเช้าใจการ implement pose detection มากขึ้น อาจเข้าใจว่า "center_weight.bin" คืออะไร และได้มาอย่างไร
