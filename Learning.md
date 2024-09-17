@@ -281,4 +281,11 @@ source code ในส่วนของ libmaix นั้นไม่เปิ�
 ตอนนี้เข้าใจว่า เราต้องสร้าง และ train model สำหรับ pose detection แล้ว convert ให้เป็นรูปแบบ awnn ด้วย online tool  
 ความยากอยู่ที่ online tool อาจไม่สามารถ convert ได้ทุก operation ใน model ของเรา โดยเราอาจต้องแบ่งส่วนที่สามารถ convert ได้ และส่วนที่ convert ไม่ได้ แยกออกจากกัน แล้วส่วนที่ convert ได้ (ซึ่งน่าจะเป็น backbone ของโมเดล) ก็ convert ไป ส่วนที่ convert ไม่ได้ (น่าจะเป็น head) ก็ไม่ต้อง convert แล้วค่อยเอามาต่อกัน
 
- 
+## Week12
+### 20240916
+### 20240917
+พยายามนำ MoveNet model มา convert ให้เป็น awnn format ด้วย online tool ก็สามารถ convert ได้สำเร็จ แต่ยังไม่สามารถ run บน v831 ได้ ซึ่ง error ที่ได้เป็นดังนี้
+
+![Screenshot 2567-09-17 at 22 43 01](https://github.com/user-attachments/assets/84a157cf-546d-44d7-bb3b-61a13a489060)
+
+เข้าใจว่า ในส่วนที่ error นั้น เป็นส่วนของ library ไม่มี source code มาให้ ทำให้ยังไม่เข้าใจว่าทำไมถึง run forward ไม่ได้
